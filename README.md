@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Vini
+# Hey there! 👋 I'm Tejaswini
 
 ### Artificial Intelligence & Data Science Undergraduate | Developer | Tech Enthusiast
 
