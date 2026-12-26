@@ -2,7 +2,7 @@
  
 <img src="intro.svg" width="100%" alt="Third-year B.E. student who enjoys building projects, AI tools and hackathons">
  
-<p align="center"><a href="https://www.linkedin.com/in/tejaswini-patil-067973283"><img src="linkedin.svg" width="260" alt="Connect on LinkedIn"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/tejaswini-patil-067973283"><img src="linkedin.svg" width="100%" alt="Connect on LinkedIn"></a></p>
  
 <img src="head-about.svg" width="100%" alt="About Me">
  
@@ -17,13 +17,11 @@
 <a href="https://github.com/Tj6195/LeetCode"><img src="card-practice.svg" width="49%" alt="LeetCode solutions"></a>
 </p>
  
-<p align="center"><a href="https://github.com/Tj6195/python-projects"><img src="more.svg" width="420" alt="More builds in python-projects"></a></p>
+<p align="center"><a href="https://github.com/Tj6195/python-projects"><img src="more.svg" width="100%" alt="More builds in python-projects"></a></p>
  
 <img src="head-tech.svg" width="100%" alt="Tech Stack">
  
-<p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,opencv,git,github,vscode&theme=dark" alt="Python, MySQL, OpenCV, Git, GitHub, VS Code"></p>
- 
-<img src="tools.svg" width="100%" alt="SQL, NumPy, Pandas, Matplotlib, Streamlit, Jupyter, Google Colab">
+<img src="tools.svg" width="100%" alt="Python, SQL, MySQL, OpenCV, Git, GitHub, VS Code, NumPy, Pandas, Matplotlib, Streamlit, Jupyter, Google Colab">
  
 <img src="footer.svg" width="100%" alt="Learning by building, improving by experimenting">
  
