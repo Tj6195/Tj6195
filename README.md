@@ -6,7 +6,7 @@
  
 <img src="head-about.svg" width="100%" alt="About Me">
  
-<img src="about.svg" width="100%" alt="Pursuing B.E. in AI and Data Science, interested in AI and ML, strengthening fundamentals, hackathon enthusiast">
+<img src="about.svg" width="100%" alt="Bookshelf: AI and Data Science, Machine Learning, Agentic AI, RAG, DSA, Open Source, Hackathons, Python and SQL">
  
 <img src="head-projects.svg" width="100%" alt="Featured Projects">
  
@@ -24,8 +24,6 @@
 <p align="center"><img src="https://skillicons.dev/icons?i=py,mysql,opencv,git,github,vscode&theme=dark" alt="Python, MySQL, OpenCV, Git, GitHub, VS Code"></p>
  
 <img src="tools.svg" width="100%" alt="SQL, NumPy, Pandas, Matplotlib, Streamlit, Jupyter, Google Colab">
- 
-<img src="exploring.svg" width="100%" alt="Currently exploring: Machine Learning and Deep Learning, Agentic AI, RAG, Data Structures and Algorithms, Open Source">
  
 <img src="footer.svg" width="100%" alt="Learning by building, improving by experimenting">
  
